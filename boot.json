@@ -1,0 +1,18 @@
+{
+  "name": "NoMoreVowsForSydney",
+  "nickName": {
+    "en": "No More Vows For Sydney",
+    "cn": "悉尼，再次逍遥法外"
+  },
+  "version": "0.1.0",
+  "styleFileList": [],
+  "scriptFileList": [],
+  "scriptFileList_inject_early": [],
+  "scriptFileList_earlyload": [],
+  "scriptFileList_preload": [
+    "sydney-vow-once.preload.js"
+  ],
+  "tweeFileList": [],
+  "imgFileList": [],
+  "additionFile": []
+}
