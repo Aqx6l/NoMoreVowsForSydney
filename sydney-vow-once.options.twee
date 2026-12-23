@@ -1,0 +1,24 @@
+:: NNVFS Options [widget]
+<<widget "NNVFS_Options">>
+<<if $options is undefined>><<set $options to {}>><</if>>
+<<if $options.nmvfsDisableSydneyVow is undefined>><<set $options.nmvfsDisableSydneyVow to true>><</if>>
+<<if $options.nmvfsDisablePlayerVow is undefined>><<set $options.nmvfsDisablePlayerVow to false>><</if>>
+<details open>
+  <summary class='settingsHeader options'><span class='gold'><<lanSwitch 'No More Vows For Sydney' '悉尼，逍遥法外'>></span></summary>
+  <div class='settingsGrid'>
+    <div class='settingsToggleItem'>
+      <label>
+        <<checkbox "$options.nmvfsDisableSydneyVow" false true autocheck>> <<lanSwitch "Disable Sydney's Vow" "禁用悉尼誓言">>
+        <span class='nnvfs-help tooltip-anchor linkBlue' tooltip="<<lanSwitch &quot;Sydney don't have to be punished when failing their chastity exam for the second time&quot; &quot;第一次挨打之后，悉尼不会再因为破誓而被惩罚&quot;>>">(?)</span>
+      </label>
+    </div>
+    <div class='settingsToggleItem'>
+      <label>
+        <<checkbox "$options.nmvfsDisablePlayerVow" false true autocheck>> <<lanSwitch "Disable The Player's Vow (Please Check the Description First)" "禁用玩家誓言（请先查看注释）">>
+        <span class='nnvfs-help tooltip-anchor linkBlue' tooltip="<<lanSwitch &quot;No longer breaks your chastity vow when having sex with Sydney after the first punishment<br><b>Important:</b> Enabling this option has consequences. You still will break your vow when having sex with other npcs, and becoming a fallen angel is unavoidable&quot; &quot;第一次挨打之后，玩家不会再因为与悉尼发生关系打破誓言<br><b>请注意：</b>勾选此选项后，与悉尼以外的人发生关系依旧会打破你的神殿誓言，并且也无法避免堕天&quot;>>">(?)</span>
+      </label>
+    </div>
+  </div>
+</details>
+<hr>
+<</widget>>
